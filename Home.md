@@ -33,6 +33,7 @@
 	
 	
 Links:
-RO wiki:
+
 https://github.com/KSP-RO/RealismOverhaul/wiki
+
 https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons
