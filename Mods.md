@@ -109,7 +109,7 @@ KSP has limited parts, mainly because they have fix sizes. This mods adds parts 
 Allows you to create interstage and nose fairings exactly how you want. They can auto-adapt procedurally to your ship or can be manually set to the size/shape you desire.
 <br>VERY recommended. 
 
-### Procedural wings
+### B9 Procedural wings
 Great mod that allows you to... Make procedural wings that you can edit size and shape as you desire.
 <br>Especially recommended for anyone wanting to build planes / shuttles.
 
