@@ -9,8 +9,8 @@ By installing RP-1, you should also install all 'Required' and 'Recommended' mod
 - [Kerbal Construction Time](#kerbal-construction-time-kct)<br>
 - [KRASH](#krash)<br>
 - [Remote Tech](#remote-tech-rt--rt2)<br>
-## [Parts mods](#parts-mods)<br>
-## [Simple yet usefull mods](#simple-yet-usefull-mods)<br>
+## [Parts mods](###parts-mods)<br>
+## [Simple yet usefull mods](##simple-yet-usefull-mods)<br>
 
 ## Utility/Gameplay Mods:
 
