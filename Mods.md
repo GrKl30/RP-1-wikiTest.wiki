@@ -11,7 +11,7 @@ In real life, oxidizers and liquid fuel come in many different types, this is al
 <br>This mod will add all those different type of fuels to KSP. Each engine have different fuel requirement to function.
 <br>Right click on your tank to choose its containg fuel(s). You can also 'show UI' for micro management of these fuels.
 <br>Some fuel need to be kept pressurised to allow the engine to function; by default procedural tanks are not pressurised, be sure to change that when needed.
-<br>More in depth explanations on RF here: https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons and https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing
+<br>More in depth explanations on RF [Here](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) and [Here](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)
 
 ### Test Flight (TF)
 Engines sometime fail. And the most you've tested/used an engine, the better your engineer are at building reliable engines.
