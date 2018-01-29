@@ -8,7 +8,7 @@ By installing RP-1, you should also install all 'Required' and 'Recommended' mod
 - [Test Flight](#test-flight-tf)<br>
 - [Kerbal Construction Time](#kerbal-construction-time-kct)<br>
 - [KRASH](#krash)<br>
-- [Remote Tech](#remote-tech-rt-rt2)<br>
+- [Remote Tech](#remote-tech-rt--rt2)<br>
 ## [Parts mods](#parts-mods)<br>
 ## [Simple yet usefull mods](#simple-yet-usefull-mods)<br>
 
