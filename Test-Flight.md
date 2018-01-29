@@ -2,14 +2,14 @@
 
 TestFlight adds 2 main mechanics: semi-random failures and maximum burn times to all engines.
 
-Engine failures are not completely random but depend on your engines current research/test rate.
+**Engine failures** are not completely random but depend on your engines current research/test rate.
 <br>Each engine has by default 0 Data Units (Du) when you first unlock it. The maximum Du you can have per engine is 10.000.
 <br>Du increase engine reliability. But even a fully researched/tested engine (with 10.000 Du) will still have some chances to fail. This risk is different per engine. For example, the early WAC engine has more chances to fail than the XSAR.
 <br>You can assign R&D teams (in exchange for cash) to provide an initial boost to your Du, this has a limit though: you can not fully research an engine just like this.
 <br>The main solution to increase the Data Units of your engines is to use them, on real rockets.
 <br>Note that Data Units will only start to add up when the launch clamps are released: you can not test an engine just by igniting it on the launchpad without really launching your rocket.
 
-All engines have a maximum rated burn time. If your engine is rated for maximum burn of 2 minutes, keeping it burning after this will gradually increase the risk of it to fail.
+All engines have a **maximum rated burn time**. If your engine is rated for maximum burn of 2 minutes, keeping it burning after this will gradually increase the risk of it to fail.
 <br>Early engines often have a pretty high failure rate. Meaning your very first flights (before they are fully tested) will almost all have engine failures.
 <br>More modern engines usually have much better reliability.
 <br>Note that during ignition, the failure rate is also higher than during the rest of the burn time.
