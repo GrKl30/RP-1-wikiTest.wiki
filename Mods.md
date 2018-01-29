@@ -4,11 +4,11 @@ By installing RP-1, you should also install all 'Required' and 'Recommended' mod
 <br>Some of those mods might be new to you, here is a quick summary of some of them.
 
 ## [Utility/Gameplay Mods](#utility/gameplay-mods)<br>
-- [Real Fuels](#real-fuels-(rf))<br>
-- [Test Flight](#test-flight-(tf))<br>
-- [Kerbal Construction Time](#kerbal-construction-time-(kct))<br>
+- [Real Fuels](#real-fuels-rf)<br>
+- [Test Flight](#test-flight-tf)<br>
+- [Kerbal Construction Time](#kerbal-construction-time-kct)<br>
 - [KRASH](#krash)<br>
-- [Remote Tech](#remote-tech-(rt-/-rt2))<br>
+- [Remote Tech](#remote-tech-rt-/-rt2)<br>
 ## [Parts mods](#parts-mods)<br>
 ## [Simple yet usefull mods](#simple-yet-usefull-mods)<br>
 
