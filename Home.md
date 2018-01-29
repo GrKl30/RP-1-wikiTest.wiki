@@ -6,25 +6,27 @@
 
 - [[Mods|Mods]]
 
-- Science (Link)
+- Science (Link) (TODO)
 
-- Crewed Science (Link)
+- Crewed Science (Link) (TODO)
 
-- Crew Training
+- [[Crew Training|Crew Training]]
 
-- Tooling
+- [[Tooling|Tooling]]
 
-- Test Flight
+- [[Avionics|Avionics]]
 
-- Kerbal Construction Time
+- [[Test Flight|Test Flight]]
 
-- Getting Started (Link)
+- [[Kerbal Construction Time|Kerbal Construction Time]]
 
-- General Tips?
+- Getting Started (Link) (TODO)
+
+- General Tips? (TODO)
 	- How to lanch in the Moons plane?
 	- How to Interplanetary transfers?
 	
-- Carreer Tips
+- Carreer Tips (TODO)
 	- KCT
 	- Tree
 	- TestFlight
